@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "stored_at": "2025-08-26T02:00:31.801745",
+    "event_type": "jira:issue_created",
+    "filename": "2025-08-26T02-00-31-801745_jira_issue_created.json"
+  },
+  "original_payload": {
+    "webhookEvent": "jira:issue_created",
+    "issue": {
+      "key": "TEST-123",
+      "id": "12345",
+      "fields": {
+        "summary": "Test issue for webhook",
+        "description": "This is a test issue to verify webhook functionality",
+        "status": {
+          "name": "To Do"
+        },
+        "priority": {
+          "name": "Medium"
+        },
+        "reporter": {
+          "displayName": "Test User"
+        },
+        "project": {
+          "key": "TEST"
+        },
+        "issuetype": {
+          "name": "Bug"
+        },
+        "created": "2025-08-26T02:00:31.801646",
+        "updated": "2025-08-26T02:00:31.801652"
+      }
+    }
+  }
+}

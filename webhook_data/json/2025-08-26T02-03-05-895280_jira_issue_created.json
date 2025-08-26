@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "stored_at": "2025-08-26T02:03:05.895280",
+    "event_type": "jira:issue_created",
+    "filename": "2025-08-26T02-03-05-895280_jira_issue_created.json"
+  },
+  "original_payload": {
+    "webhookEvent": "jira:issue_created",
+    "issue": {
+      "key": "AUTOQA-001",
+      "id": "20001",
+      "fields": {
+        "summary": "Implement automated QA workflow",
+        "description": "Create an automated testing pipeline for quality assurance",
+        "status": {
+          "name": "To Do"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "assignee": {
+          "displayName": "QA Team"
+        },
+        "reporter": {
+          "displayName": "Product Manager"
+        },
+        "project": {
+          "key": "AUTOQA"
+        },
+        "issuetype": {
+          "name": "Epic"
+        },
+        "created": "2025-08-25T22:00:00.000Z",
+        "updated": "2025-08-25T22:00:00.000Z"
+      }
+    }
+  }
+}

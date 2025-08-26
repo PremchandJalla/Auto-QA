@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "stored_at": "2025-08-26T02:00:40.643825",
+    "event_type": "jira:issue_updated",
+    "filename": "2025-08-26T02-00-40-643825_jira_issue_updated.json"
+  },
+  "original_payload": {
+    "webhookEvent": "jira:issue_updated",
+    "issue": {
+      "key": "PROJ-456",
+      "id": "10002",
+      "fields": {
+        "summary": "Critical bug in production",
+        "description": "The application crashes when users try to login",
+        "status": {
+          "name": "In Progress"
+        },
+        "priority": {
+          "name": "Critical"
+        },
+        "assignee": {
+          "displayName": "Alice Johnson"
+        },
+        "reporter": {
+          "displayName": "Bob Smith"
+        },
+        "project": {
+          "key": "PROJ"
+        },
+        "issuetype": {
+          "name": "Bug"
+        },
+        "created": "2025-08-25T10:00:00.000Z",
+        "updated": "2025-08-25T14:30:00.000Z"
+      }
+    },
+    "changelog": {
+      "items": [
+        {
+          "field": "status",
+          "fromString": "To Do",
+          "toString": "In Progress"
+        },
+        {
+          "field": "assignee",
+          "fromString": null,
+          "toString": "Alice Johnson"
+        }
+      ]
+    }
+  }
+}

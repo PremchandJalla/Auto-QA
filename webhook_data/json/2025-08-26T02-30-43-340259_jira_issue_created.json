@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "stored_at": "2025-08-26T02:30:43.340259",
+    "event_type": "jira:issue_created",
+    "filename": "2025-08-26T02-30-43-340259_jira_issue_created.json"
+  },
+  "original_payload": {
+    "webhookEvent": "jira:issue_created",
+    "issue": {
+      "key": "STORAGE-TEST-002",
+      "id": "99997",
+      "fields": {
+        "summary": "Testing JSON storage fix",
+        "description": "Testing if the new storage system creates JSON files",
+        "status": {
+          "name": "To Do"
+        },
+        "priority": {
+          "name": "High"
+        },
+        "assignee": {
+          "displayName": "Storage Tester"
+        },
+        "reporter": {
+          "displayName": "JSON Test"
+        },
+        "project": {
+          "key": "STORAGE"
+        },
+        "issuetype": {
+          "name": "Story"
+        },
+        "created": "2025-08-25T22:32:00.000Z",
+        "updated": "2025-08-25T22:32:00.000Z"
+      }
+    }
+  }
+}
